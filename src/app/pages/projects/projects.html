@@ -1,0 +1,28 @@
+<!-- PORTFOLIO SECTION -->
+<section class="pt-28 pb-16 container mx-auto px-4">
+  <!-- HEADER -->
+  <div class="text-center mb-12">
+    <p class="text-blue-500 text-sm font-semibold uppercase tracking-wide mb-2">PORTFOLIO</p>
+    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">My Creative Works</h1>
+    <p class="text-gray-600 max-w-2xl mx-auto">
+      Here's a selection of some of my recent work. For more details about my experience and skills, feel free to check out my CV.
+    </p>
+  </div>
+
+  <!-- Loading / Error -->
+  <div *ngIf="loading" class="text-center py-12">
+    <p class="text-gray-500">Loading projects…</p>
+  </div>
+  <div *ngIf="error" class="text-center py-12 text-red-600">
+    Failed to load projects.
+  </div>
+
+  <!-- Projects Grid -->
+  <div *ngIf="!loading && !error" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <app-project-card *ngFor="let p of projects" [project]="p"></app-project-card>
+
+    <div *ngIf="projects.length === 0" class="col-span-full text-center py-12 text-gray-500">
+      No projects available yet.
+    </div>
+  </div>
+</section>

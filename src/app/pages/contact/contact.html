@@ -1,0 +1,69 @@
+<section class="pt-28 pb-16 container mx-auto px-4">
+
+  <div class="text-center mb-14">
+    <h1 class="text-4xl font-bold">Get In Touch</h1>
+    <p class="text-gray-600 mt-3 max-w-xl mx-auto">
+      Have a project idea or need a developer you can trust? I’d love to hear about it.
+    </p>
+  </div>
+
+  <div class="max-w-2xl mx-auto bg-white p-10 rounded-xl shadow">
+
+    <!-- CONTACT FORM -->
+    <form [formGroup]="contactForm" (ngSubmit)="sendMessage()">
+
+      <label class="block mb-4">
+        <span class="font-medium">Full Name</span>
+        <input formControlName="name" type="text"
+               class="w-full mt-2 p-3 rounded-md border"
+               placeholder="Enter your full name">
+      </label>
+
+      <label class="block mb-4">
+        <span class="font-medium">Email Address</span>
+        <input formControlName="email" type="email"
+               class="w-full mt-2 p-3 rounded-md border"
+               placeholder="example@email.com">
+      </label>
+
+      <label class="block mb-4">
+        <span class="font-medium">Message</span>
+        <textarea formControlName="message"
+                  rows="5"
+                  class="w-full mt-2 p-3 rounded-md border"
+                  placeholder="Tell me about your project..."></textarea>
+      </label>
+
+      <button type="submit"
+              [disabled]="isLoading"
+              class="w-full mt-4 bg-blue-600 text-white py-3 rounded-md hover:bg-blue-700 transition">
+        {{ isLoading ? 'Sending...' : 'Send Message' }}
+      </button>
+
+    </form>
+
+    <!-- SUCCESS -->
+    <div *ngIf="messageSent" class="mt-6 p-4 bg-green-100 text-green-700 rounded-md">
+      Message sent successfully! I will get back to you shortly.
+    </div>
+
+    <!-- ERROR -->
+    <div *ngIf="errorOccurred" class="mt-6 p-4 bg-red-100 text-red-700 rounded-md">
+      Something went wrong. Please try again.
+    </div>
+
+  </div>
+
+  <!-- QUICK CONTACT INFO -->
+  <div class="text-center mt-12">
+    <h2 class="text-2xl font-semibold mb-4">Other Ways to Reach Me</h2>
+
+    <p class="text-gray-700">📧 abdullateefidris99@gmail.com</p>
+    <p class="text-gray-700">📱 +234 810 387 5572</p>
+    <p class="mt-2">
+      <a href="https://wa.me/2348103875572"
+         class="text-blue-600 font-medium">Chat on WhatsApp</a>
+    </p>
+  </div>
+
+</section>

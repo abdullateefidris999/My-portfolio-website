@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Farm-Advisor",
+    "description": "An AI-powered Livestock Advisory System tailored for farmers to provide real-time guidance on livestock management, health, and productivity.",
+    "role": "Full-stack Developer",
+    "tech": ["Angular", "Firebase", "OpenAI", "Cloud functions"],
+    "image": "images/farm-landing-page-1.png",
+    "github": "https://github.com/abdullateefidris999",
+    "demo": "https://farmadvisorr.netlify.app/"
+  },
+  {
+    "title": "Equipment Leasing Registration Portal",
+    "description": "A large-scale enterprise system used by ELRA to streamline the registration of lessors, lessees and other stakeholders, as well as registration of lease agreements.",
+    "role": "Frontend Developer",
+    "tech": ["Laravel", "Angular", "MySQL"],
+    "image": "images/elrp.png",
+    "github": "https://github.com/abdullateefidris999",
+    "demo": "https://app.elra.gov.ng/"
+  },
+  {
+    "title": "ECMS Electronic Court Management System",
+    "description": "An internal tool for the High Court to manage cases, schedules, documents, and administrative workflows efficiently.",
+    "role": "Quality Assurance & Frontend",
+    "tech": ["Laravel", "Angular", "PrimeNG"],
+    "image": "images/ecms-1.png",
+    "github": "https://github.com/abdullateefidris999",
+    "demo": "https://portal.fhc.gov.ng/"
+  },
+  {
+    "title": "E-Vote System",
+    "description": "A secure and user-friendly electronic voting platform designed for institutions and organizations to conduct transparent and efficient elections.",
+    "role": "Full-stack Developer",
+    "tech": ["Angular", "Laravel", "MySQL"],
+    "image": "images/voter-page.png",
+    "github": "https://github.com/abdullateefidris999",
+    "demo": "/images/host-page.png"
+  },
+  {
+    "title": "ELRA Marketplace",
+    "description": "A secure and user-friendly electronic voting platform designed for institutions and organizations to conduct transparent and efficient elections.",
+    "role": "Frontend Developer",
+    "tech": ["Laravel", "Angular", "MySQL"],
+    "image": "images/elra-marketplace.png",
+    "github": "https://github.com/abdullateefidris999",
+    "demo": "https://marketplace.elra.gov.ng/"
+  },
+  {
+    "title": "KwanKwansiyya Development Foundation",
+    "description": "A feature-rich CRM dashboard for managing customer interactions, sales pipelines, and business relationships.",
+    "role": "Lead Frontend Developer",
+    "tech": ["Angular", "NgRx", "RxJS"],
+    "image": "assets/projects/crm.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "title": "E-commerce REST API",
+    "description": "A scalable and secure REST API for an e-commerce platform with payment integration and inventory management.",
+    "role": "Backend Developer",
+    "tech": ["Laravel", "PHP", "PostgreSQL"],
+    "image": "assets/projects/ecommerce.png",
+    "github": "#",
+    "demo": "#"
+  }
+]
+

@@ -1,0 +1,123 @@
+<!-- HERO -->
+<section class="pt-20 pb-12 container mx-auto px-4">
+  <div class="flex flex-col md:flex-row items-center gap-10 mt-5">
+    <div class="flex-1">
+      <span class="inline-block bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-semibold ">
+        Available for Freelance Work
+      </span>
+
+      <h1 class="text-4xl md:text-5xl font-extrabold mt-4 leading-tight text-gray-900">
+        Full Stack Developer — Angular, Laravel, Mobile & Web Apps
+      </h1>
+
+      <p class="mt-6 text-gray-700 max-w-2xl text-lg">
+        A freelance software developer crafting high-quality, modern web and mobile applications to solve complex business problems.
+      </p>
+
+      <div class="mt-6 flex gap-4">
+        <a routerLink="/about" fragment="contact" class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md shadow">
+          Hire Me
+        </a>
+        <a routerLink="/about" class="inline-flex items-center justify-center border border-blue-600 text-blue-600 px-6 py-3 rounded-md hover:bg-blue-50">
+          View Services
+        </a>
+      </div>
+    </div>
+
+    <div class="flex-1 flex justify-center">
+      <!-- Replace with your profile image in /assets/profile.png -->
+      <img src="images/my-pic.jpg" alt="Abdullateef Idris" class="w-80 h-80 rounded-full object-cover shadow-lg">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="py-12 container mx-auto px-4">
+  <div class="max-w-4xl">
+    <h2 class="text-3xl font-bold text-gray-900 mb-4">About Me</h2>
+    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+      Passionate and results-driven Full Stack Developer with over 5 years of experience building scalable web and mobile applications. I specialize in creating robust solutions using modern technologies and best practices.
+    </p>
+
+    <div class="flex flex-wrap gap-2">
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">Angular</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">Laravel</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">React</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">MySQL</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">PHP</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">HTML/CSS/JS</span>
+      <span class="px-4 py-2 bg-blue-50 text-blue-600 rounded-full text-sm font-medium">Flutter</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section class="py-12 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-2xl font-semibold">Featured Projects</h2>
+      <a routerLink="/projects" class="text-blue-600 font-medium hidden md:inline">View all projects →</a>
+    </div>
+
+    <!-- Loading / Error -->
+    <div *ngIf="loading" class="text-center py-12">Loading projects…</div>
+    <div *ngIf="error" class="text-center py-12 text-red-600">Failed to load projects.</div>
+
+    <!-- Projects Grid -->
+    <div *ngIf="!loading && !error" class="grid md:grid-cols-3 gap-6">
+      <app-project-card *ngFor="let p of featuredProjects" [project]="p"></app-project-card>
+
+      <!-- If there are fewer than 3 projects, show placeholders -->
+      <div *ngIf="projects.length === 0" class="col-span-full text-center py-12 text-gray-500">
+        No projects available yet. Add projects.json to <code>/src/assets/projects.json</code>.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WORK WITH ME -->
+<section class="py-16 container mx-auto px-4">
+  <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Why Work With Me?</h2>
+
+  <div class="grid md:grid-cols-4 gap-6">
+    <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm text-center">
+      <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Fast Delivery</h3>
+      <p class="text-gray-600 text-sm">Efficient development cycles that deliver results on time.</p>
+    </div>
+
+    <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm text-center">
+      <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
+        </svg>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Clean UI/UX</h3>
+      <p class="text-gray-600 text-sm">Intuitive and beautiful user interfaces that users love.</p>
+    </div>
+
+    <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm text-center">
+      <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+        </svg>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Secure Backend</h3>
+      <p class="text-gray-600 text-sm">Robust and secure server-side logic with best practices.</p>
+    </div>
+
+    <div class="p-6 bg-white border border-gray-100 rounded-xl shadow-sm text-center">
+      <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+        </svg>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Professional Communication</h3>
+      <p class="text-gray-600 text-sm">Clear, consistent updates and friendly collaboration.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+<nav class="fixed w-full top-0 bg-white shadow-sm z-50">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+
+    <!-- LOGO -->
+    <a routerLink="/" class="flex items-center gap-2 text-2xl font-bold text-blue-700">
+      <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
+        <span class="text-white font-bold text-lg">A</span>
+      </div>
+      <span>Abdullateef.dev</span>
+    </a>
+
+    <!-- DESKTOP MENU -->
+    <div class="hidden md:flex items-center gap-8">
+      <ul class="flex gap-8 font-medium text-gray-700">
+        <li><a routerLink="/" routerLinkActive="text-blue-600">Home</a></li>
+        <li><a routerLink="/about" routerLinkActive="text-blue-600">About</a></li>
+        <li><a routerLink="/projects" routerLinkActive="text-blue-600">Projects</a></li>
+        <li><a routerLink="/about" fragment="contact" routerLinkActive="text-blue-600">Contact Me</a></li>
+      </ul>
+      <a routerLink="/about" fragment="cv" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md font-medium transition-colors">
+        Download CV
+      </a>
+    </div>
+
+    <!-- MOBILE ICON -->
+    <button
+      class="md:hidden text-3xl"
+      (click)="menuOpen = !menuOpen">
+      ☰
+    </button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div *ngIf="menuOpen" class="md:hidden bg-white border-t">
+    <ul class="flex flex-col p-4 gap-4 text-gray-700 font-medium">
+      <li><a routerLink="/" (click)="menuOpen=false">Home</a></li>
+      <li><a routerLink="/about" (click)="menuOpen=false">About</a></li>
+      <li><a routerLink="/projects" (click)="menuOpen=false">Projects</a></li>
+      <li><a routerLink="/about" fragment="contact" (click)="menuOpen=false">Contact Me</a></li>
+    </ul>
+  </div>
+</nav>
